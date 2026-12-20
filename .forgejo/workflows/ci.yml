@@ -16,5 +16,3 @@ jobs:
           go-version-file: go.mod
 
       - uses: j178/prek-action@v3.1.2
-        env:
-          SKIP: go-get-update

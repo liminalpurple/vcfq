@@ -46,13 +46,6 @@ repos:
         language: system
         types: [go]
 
-      - id: go-get-update
-        name: go get -u
-        entry: sh -c 'GOWORK=off go get -u ./...'
-        language: system
-        types: [go]
-        pass_filenames: false
-
       - id: go-mod-tidy
         name: go mod tidy
         entry: go mod tidy
