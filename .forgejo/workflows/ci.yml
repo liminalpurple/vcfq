@@ -7,6 +7,7 @@ on:
 
 jobs:
   prek:
+    name: Test & Lint
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
